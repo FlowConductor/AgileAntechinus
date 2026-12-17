@@ -1,8 +1,8 @@
 # Post-Fire Habitat Recovery: Predicting Agile Antechinus (*Antechinus agilis*) Presence
 
-- **Student Name:** `[Your Name & Surname]`
-- **Student Number:** `[Your Student Number]`
-- **Deployed App URL:** `[Your Streamlit Community Cloud URL, e.g. https://....streamlit.app]`
+- **Student Name:** Şenol Taş
+- **Student Number:** 0515240033
+- **Deployed App URL:** https://antechinus.streamlit.app/
 
 ## Project Overview
 
