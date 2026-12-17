@@ -28,6 +28,8 @@ As climate change increases wildfire frequency and severity, wildlife conservati
 ├── requirements.txt              # Python dependencies for local & Streamlit Cloud deployment
 ├── data/
 │   └── antechinus_trapping.csv   # Trap-level Antechinus agilis dataset (from Zenodo 4943452)
+├── assets/
+│   └── antechinus_agilis.jpg     # Agile Antechinus photo (Mel Williams, CC BY 2.0)
 └── README.md                     # Project documentation, references, and AI use statement
 ```
 
@@ -53,6 +55,7 @@ As climate change increases wildfire frequency and severity, wildlife conservati
 2. Banks, S. C., Davies, I. D., & Cary, G. J. (2017). When can refuges mediate the genetic effects of fire regimes? A simulation study of the effects of topography and weather on neutral and adaptive genetic diversity in fire-prone forests / *Ecography*. https://doi.org/10.1111/ecog.02251
 3. Scikit-learn documentation: `Pipeline`, `ColumnTransformer`, `OneHotEncoder`, `RandomForestClassifier`. https://scikit-learn.org/stable/
 4. Streamlit documentation: `st.tabs`, `st.form`, `st.cache_data`, `st.cache_resource`. https://docs.streamlit.io/
+5. Agile Antechinus (*Antechinus agilis*) photograph: Mel Williams (CC BY 2.0), via Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Agile_Antechinus_(Antechinus_agilis)_on_cloth,_close-up_from_front.jpg
 
 ## AI Use Statement
 

@@ -18,6 +18,7 @@ st.set_page_config(
 )
 
 DATA_PATH = os.path.join("data", "antechinus_trapping.csv")
+IMAGE_PATH = os.path.join("assets", "antechinus_agilis.jpg")
 SOURCE_URL = "https://zenodo.org/records/4943452"
 DOI_URL = "https://doi.org/10.5061/dryad.k47b2"
 
@@ -162,6 +163,12 @@ with tab1:
 
     col_info, col_target = st.columns([2, 1])
     with col_info:
+        if os.path.exists(IMAGE_PATH):
+            st.image(
+                IMAGE_PATH,
+                caption="Agile Antechinus (Antechinus agilis). Photo: Mel Williams (CC BY 2.0, Wikimedia Commons)",
+                width=420,
+            )
         st.subheader("Dataset & Real-World Relevance")
         st.markdown(
             f"""
