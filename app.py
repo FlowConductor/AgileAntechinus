@@ -13,7 +13,6 @@ from sklearn.metrics import accuracy_score, confusion_matrix, classification_rep
 
 st.set_page_config(
     page_title="Agile Antechinus Post-Fire Classification",
-    page_icon="🐾",
     layout="wide",
 )
 
@@ -124,7 +123,7 @@ df_raw = load_data()
 
 # Sidebar summary
 with st.sidebar:
-    st.title("🐾 Antechinus Classifier")
+    st.title("Antechinus Classifier")
     st.markdown(
         "**Model:** Random Forest (`n_estimators=200`)\n\n"
         "**Train / Test Split:** 70% / 30% (`random_state=42`)"
